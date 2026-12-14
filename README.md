@@ -18,6 +18,8 @@ We formalize this as **Spatial Functional Bandwidth (SFB)**: the average functio
 
 [Revised theory draft](docs/theoretical_framework.md) develops the empirical puzzle, distinguishes individual exposure across settings from overlap between the same pairs of devices, and specifies what the GPS data can test.
 
+[Empirical design using existing data](docs/empirical_design.md) specifies the GPS, ACS, and LODES linkage, the commuting benchmark, and the longitudinal outcome.
+
 The project bridges three bodies of literature:
 
 **1. Stratification, neighborhood effects, and the limits of friendship-based measures**  
