@@ -145,6 +145,7 @@ Full results on real GPS data pending data access.
 ## Related Work
 
 - Cantillán, R. (in prep). *Strategic Multiplexity and Threshold Dynamics in Urban Protest*. Working paper.
+- Lin, K.-H., Hung, K., Voldoire, T., Piccone, D., Handwerker, E. W., & Dey, M. (2025). [The Contagion of Labor: Linking Workplace Copresence and Occupational Mobility Patterns](https://doi.org/10.1086/736439). *American Journal of Sociology*, 131(1), 200–237.
 - Chetty, R., Jackson, M.O., Kuchler, T., Stroebel, J. et al. (2022a). Social capital I: measurement and associations with economic mobility. *Nature*, 608(7921), 108–121.
 - Chetty, R., Jackson, M.O., Kuchler, T., Stroebel, J. et al. (2022b). Social capital II: determinants of economic connectedness. *Nature*, 608(7921), 122–134.
 - Chandrasekhar, A., Chaudhary, V., Golub, B., & Jackson, M.O. (2025). *Multiplexing in Networks and Diffusion*. SSRN Working Paper.
